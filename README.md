@@ -2,8 +2,7 @@
          alt="Waving hand animated gif"
          height="45"
          width="45" />, I'm Ayushi Chopra</h1>
-<h5 align="center">
-  A 4th year student persuing Btech in Computer Science.
+
 <h3 align="center">A passionate Software Engineer</h3>
 <img
   align="center"
